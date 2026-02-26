@@ -1,0 +1,6 @@
+{
+  "name": "bootnode-api",
+  "description": "Interact with 100+ blockchains via Bootnode APIs. Covers EVM and non-EVM chains with RPC, data, token, NFT, webhook, and wallet APIs.",
+  "tags": ["blockchain", "web3", "rpc", "api", "bootnode"],
+  "author": "hanzo-bot"
+}
